@@ -17,3 +17,6 @@ Completed SEED reform: [UI-001](../tasks/archive/UI-001.md). Native implementati
 UI-006: archive-inspired open item presentation, shop/wardrobe/reward detail and clan panels integrated. Next visual review; no production economy or persistence.
 
 UI-007: shared component migration integrated; visual review of current active demo (including CSS cascade and real mobile layouts) pending.
+
+
+D-021: dark palette anchors registered in SEED; apply to the active design consumer and verify real contrast/visual states when requested. Light and historical implementations remain unchanged.

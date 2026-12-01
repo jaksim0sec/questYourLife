@@ -15,6 +15,8 @@ references: [U-01, U-02, D-011]
 
 SEED는 디자인 규격·표현·조합·시각 검증의 정본이다. 제품 결정·개발 절차·작업 상태는 AGENTS에서 라우팅한다. v0.15의 승인 범위는 [D-012](../docs/DECISIONS.md)에 한정되며 proposed 및 Native/기능 미검증 상태는 유지한다.
 
+> **D-021 (2026-12-01):** 새 다크 기준색 5종 사용자 승인. [F-COLOR](foundations/color-surfaces.md#d-021--사용자-승인-다크-팔레트-2026-12-01) 및 `refinements.palette.dark` 우선. 등록만 완료; 시연/Android 적용은 별도. 기존 라이트·유물 값 보존.
+
 기준: 중립적이고 정돈된 조작 UI + 굵기 있는 명확한 정보 계층 + 붉은 도장 정체성 + 표현력 있는 3D 보상. 컨셉의 콘텐츠·탭 수·배치를 복제하지 않는다. 새 토큰/상태는 제안, 기존 상단은 승인 정본이다.
 
 **2026-11-10 D-015 추가 승인:** 상단 Root/Standard의 최종 서체·폰트 크기·굵기·아이콘/여백 및 웹 하단 마이 스마일·클랜 Fill 매핑은 [NAV-TOP](TOP_NAVIGATION.md) → [C-BOTTOM](components/bottom-navigation.md) → [기계 판독값](implementation/v015-tokens.json)으로 진입한다. 공통 CSS는 `seed/styles/seed-standard.css`가 단독 소유하고 Lab A/B 시험 스타일은 종료했다. 기존 Soft 56종과 전체 제품 IA는 그대로 둔다.

@@ -71,3 +71,6 @@
 ## D-020 partial resolution
 
 O-003 active demo root names/order and supporting DM placement are agreed: Home / Quests / Explore / Clan / My. Deep links, production/Android navigation and OS Back remain open. O-004/O-015 now have a coordinated content-priority proposal in [experience architecture](product/EXPERIENCE_ARCHITECTURE.md), pending actual page review. Other economic, social, AI and data-policy questions remain unchanged.
+
+
+D-021 partially resolves O-006 for the five approved dark palette anchors and selective accent use. Light, derived tones, exact component mapping and physical visual review remain open.

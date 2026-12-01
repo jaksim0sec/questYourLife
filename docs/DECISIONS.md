@@ -126,3 +126,8 @@ The supplied header reference applies to Standard headers only (Global Inner and
 ## D-020 · Active demo IA and purpose-first page production [user direction · 2026-11-28]
 
 User agreed to Home / Quests / Explore / Clan / My and DM as a supporting destination, then requested one coordinated purpose/flow design pass. Adopt this working IA for the active demo; it supersedes the historical DM root there, not the archived preview or existing Android app. DM is accessible from the Root hamburger menu and returns to its caller. Page content priorities, secondary route types and acceptance are the [working experience architecture](product/EXPERIENCE_ARCHITECTURE.md), not blanket feature or visual approval. Final deep links, data policies, real service integration and detailed page review remain open.
+
+
+## D-021 · Updated dark palette [user approval · 2026-12-01]
+
+User accepted the new five-color palette and asked to register it first. The approved dark direction is owned by [F-COLOR](../seed/foundations/color-surfaces.md) and its machine-readable refinement tokens. Ordinary controls are achromatic by default; brand and reward accents are selective. This supersedes v5 dark palette direction only, not historical D-012, Light, unapproved derived colors, reward policy, navigation or Android. No runtime style changes in this registration. Contrast guards are recorded in F-COLOR; actual visual verification remains open.

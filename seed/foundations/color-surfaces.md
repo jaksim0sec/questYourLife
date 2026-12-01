@@ -188,3 +188,18 @@ Pressed는 원래 tone을 유지한 채 Light 검정 6%, Dark 흰색 8% overlay�
 ## Expressive demo working palette (v5 direction)
 
 Ordinary layers must be achromatic; no accidental purple, blue, or warm tint in neutral surfaces. Preserve brand red and reward gold as semantic accents, not a universal CTA color. Both neutral high-contrast and brand actions remain available. Use `refinements.palette` for the new demo; do not rewrite historical v0.15 values. The user accepted the v5 visual direction, not a blanket native or per-pixel certification.
+
+
+## D-021 · 사용자 승인 다크 팔레트 (2026-12-01)
+
+새 디자인 방향의 5개 기준색을 등록한다. 정본은 [refinements.palette.dark](../implementation/v015-tokens.json)이며 이전 v0.15 및 유물은 이력으로 보존한다. 이번 등록은 실제 시연 CSS 적용과 별개다.
+
+| Role | HEX | Usage |
+|---|---|---|
+| canvas | `#151515` | 평상시 페이지 배경 |
+| surface | `#272727` | 의미 있는 그룹·컨트롤 면 |
+| foreground | `#F5F5F5` | 주 전경·중립 High 행동 |
+| brand | `#FF454F` | 정체성·선택적 핵심 인터랙션 |
+| reward | `#F4CB76` | 성취·보상 강조, 오브젝트 아트 색상과 독립 |
+
+일반 조작은 무채색 우선. 브랜드 빨강을 모든 버튼·진행률·선택·면에 강제하지 않는다. 보상색을 전체 UI에 전파하지 않는다. 기존 Light, soft/line/secondary, 의미색, legacy secondaryCTA 매핑은 변경하지 않는다. 새로운 Red/Gold가 텍스트가 들어가는 면으로 사용될 경우 어두운 `#151515` 전경을 우선 검토한다. 흰색/#FF454F 대비 3.38:1로 일반 텍스트 4.5:1 기준에 미달; #151515/#FF454F 5.41:1, #151515/#F4CB76 11.87:1. 주 전경/배경 16.75:1, 주 전경/표면 13.70:1. 불투명 sRGB 계산만 확인했으며 실제 렌더·상태·접근성 검증은 별도다. 라이트 모드 및 파생색의 재설계는 후속 검토.

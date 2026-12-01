@@ -17,3 +17,6 @@
 UI-006: active demo has shop, filtered owned-preview wardrobe, non-owned isolated try-on, reward previews and clan insight panels. Visual verification remains open.
 
 UI-007: direct SEED stylesheet/runtime consumption, shared media/item display, filter chips, distinct clan tabs and list roles; visual review pending.
+
+
+D-021: user-approved dark palette registered in SEED refinements; active web CSS and Android unchanged.

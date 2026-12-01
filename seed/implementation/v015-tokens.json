@@ -680,14 +680,16 @@
       }
     },
     "palette": {
-      "status": "v5-working-visual-direction",
+      "status": "v6-dark-palette-user-approved-2026-12-01",
       "dark": {
-        "canvas": "#141414",
-        "surface": "#202020",
+        "canvas": "#151515",
+        "surface": "#272727",
         "soft": "#2c2c2c",
         "line": "#383838",
-        "foreground": "#f6f6f6",
-        "secondary": "#adadad"
+        "foreground": "#F5F5F5",
+        "secondary": "#adadad",
+        "brand": "#FF454F",
+        "reward": "#F4CB76"
       },
       "light": {
         "canvas": "#f6f6f6",
@@ -697,8 +699,21 @@
         "foreground": "#212121",
         "secondary": "#717171"
       },
-      "brand": "preserve color.[theme].brand",
-      "reward": "preserve color.[theme].secondaryCTA"
+      "brand": "dark: refinements.palette.dark.brand; light: preserve color.light.brand pending review",
+      "reward": "dark: refinements.palette.dark.reward (accent, not legacy secondaryCTA); light: preserve color.light.secondaryCTA pending review",
+      "application": {
+        "status": "registered-not-applied",
+        "decision": "D-021",
+        "scope": "active design direction; dark base and selective accents only",
+        "ordinaryActions": "achromatic default; brand reserved for deliberate accents",
+        "rewardAccent": "achievement feedback and art; no economy or CTA policy change",
+        "contrast": {
+          "recommendedOnBrand": "#151515",
+          "recommendedOnReward": "#151515",
+          "whiteOnBrandAllowedForNormalText": false
+        },
+        "unchanged": "light palette, unapproved derived tones, legacy v0.15, web demo CSS, archive, Android"
+      }
     },
     "presentation": {
       "decorativeOrdinals": false,

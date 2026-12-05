@@ -110,3 +110,10 @@ SVG 경로 전환과 보상 PNG 8종 등록은 완료했다. 기존 preview 래�
 `assets/art/questbooks/reading.svg`, `language.svg`, `focus.svg`, `journal.svg`: original themed vector review artwork for four example books, 240×300 viewBox. These are content art, not Soft UI icons or reward assets; no cover lettering baked into the file. Titles remain accessible HTML. Existing art untouched. Actual browser appearance and production art approval pending.
 
 UI-005: retain four dedicated cover SVGs, now with titles outside the illustration and natural Korean wrapping. Mascot paper backing is a CSS presentation candidate, not a modification of the face PNG. Joint challenge banner uses a single existing chest as the main object and separates participant avatars. Visual approval pending.
+
+## 2026-12-05 · 3D 마스코트 베이스 등록
+
+- 관리 정본: [mascot-base.obj](../../assets/art/mascot/mascot-base.obj). 사용자 제작 Nomad Sculpt 귀와 구형 머리를 기반으로 반대쪽 귀 대칭 및 좌표축/노멀을 교정한 독립 파츠 모델(Head 및 양쪽 귀). 원본 조형과 UV를 보존한다. 최종 교정 OBJ와 Git blob SHA `6e7d5a8722f8ef9f3860fc95472ac7a6e44a1717` 일치 확인.
+- 검수용 파생 산출물: [mascot-base-viewer.html](../../assets/art/mascot/mascot-base-viewer.html). 사용자가 검토한 기존 오프라인 초경량 WebGL 뷰어 그대로이며 최초/초기화 카메라가 정면을 향하는 교정본. Git blob SHA `a345d9230300604859b2b5469ad6e03a597d8f30` 일치 확인. 이 파일을 별도의 에셋 정본 또는 활성 앱/웹 데모로 취급하지 않는다.
+- 재질, 표정, 소품은 아직 베이스에 추가하지 않는다. 기존 도장 PNG, 꾸미기 ID, 웹 데모, Android 화면, 데이터 및 다른 브랜치는 변경하지 않는다.
+- 검증: OBJ/HTML 원본 Git blob 일치 PASS. GLB 바이너리 직접 업로드와 실제 WebGL/Android 통합 및 렌더링은 NOT RUN (현재 도구의 바이너리 전달 및 로컬 원격 Git 접근 제한). TRACE CLI는 원격 저장소 로컬 체크아웃 불가로 NOT RUN. 에셋 등록과 런타임 적용/승인은 별개다.

@@ -20,3 +20,5 @@ UI-007: direct SEED stylesheet/runtime consumption, shared media/item display, f
 
 
 D-021: user-approved dark palette registered in SEED refinements; active web CSS and Android unchanged.
+
+2026-12-05: user-supplied Nomad Sculpt-derived 3D mascot base (separate head/ears) registered as common OBJ source with the corrected front-view inspection HTML. Existing 2D mascot and consumers unchanged; 3D runtime integration pending. [Asset contract](../assets/README.md).
